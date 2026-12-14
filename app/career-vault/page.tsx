@@ -1,0 +1,3 @@
+import Link from "next/link";
+import AchievementBank from "@/components/achievement-bank";
+export default function CareerVaultPage(){return <main className="report-shell"><header className="workspace-header"><Link className="wordmark" href="/">Align<span>CV</span></Link><nav><Link href="/">New review</Link><Link href="/results">Current report</Link></nav></header><div className="feature-page"><p className="eyebrow">Your professional archive</p><h1>Keep the details of your work.</h1><p className="feature-lede">Save projects, contributions and outcomes while they are fresh. These notes stay in this browser and are never added to a resume automatically.</p><AchievementBank/></div></main>}
